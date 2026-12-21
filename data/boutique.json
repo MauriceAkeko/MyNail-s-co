@@ -1,0 +1,21 @@
+{
+ "nom": "MyNail’s&co",
+ "lieu": "Riviera 2",
+ "horaires": "Du lundi au samedi, de 9h à minuit",
+ "livraison": "Livraison généralement l’après-midi",
+ "telephones": [
+  "07 14 31 88 31",
+  "05 01 77 85 53"
+ ],
+ "whatsapp": "2250714318831",
+ "paiements": [
+  {
+   "nom": "Wave",
+   "numero": "05 01 77 85 53"
+  },
+  {
+   "nom": "Orange Money",
+   "numero": "07 14 31 88 31"
+  }
+ ]
+}

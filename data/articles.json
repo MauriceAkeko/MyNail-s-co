@@ -1,0 +1,217 @@
+[
+ {
+  "id": "press-on",
+  "nom": "Press on nails caramel",
+  "categorie": "Press on nails",
+  "images": [
+   "/products/press-on-caramel-1.webp"
+  ],
+  "description": "Faux ongles faits main et réutilisables.",
+  "options": [
+   {
+    "nom": "Modèle caramel",
+    "prix": 3000
+   },
+   {
+    "nom": "Confection personnalisée",
+    "prix": 4000
+   }
+  ],
+  "tailles": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ]
+ },
+ {
+  "id": "rhode",
+  "nom": "Gloss Rhode",
+  "categorie": "Gloss",
+  "images": [
+   "/products/gloss-rhode-1.webp"
+  ],
+  "description": "Baume à lèvres teinté, 8 teintes.",
+  "options": [
+   {
+    "nom": "Ribbon",
+    "prix": 1500
+   },
+   {
+    "nom": "Espresso",
+    "prix": 1500
+   },
+   {
+    "nom": "Toast",
+    "prix": 1500
+   },
+   {
+    "nom": "Salty tan",
+    "prix": 1500
+   },
+   {
+    "nom": "Peach pit",
+    "prix": 1500
+   },
+   {
+    "nom": "Guava spritz",
+    "prix": 1500
+   },
+   {
+    "nom": "Raspberry jelly",
+    "prix": 1500
+   },
+   {
+    "nom": "Vanilla",
+    "prix": 1500
+   }
+  ]
+ },
+ {
+  "id": "kiko",
+  "nom": "Palette de 6 gloss Kiko",
+  "categorie": "Gloss",
+  "images": [
+   "/products/gloss-kiko-1.webp"
+  ],
+  "description": "En coffret ou à l’unité (précisez la teinte en note).",
+  "options": [
+   {
+    "nom": "Coffret de 6",
+    "prix": 15000
+   },
+   {
+    "nom": "À l’unité",
+    "prix": 3500
+   }
+  ]
+ },
+ {
+  "id": "huda",
+  "nom": "Lip stain Huda Beauty",
+  "categorie": "Gloss",
+  "images": [
+   "/products/lip-stain-1.webp"
+  ],
+  "description": "Tient 24 h sans transfert.",
+  "options": [
+   {
+    "nom": "Baby pink",
+    "prix": 2500
+   },
+   {
+    "nom": "Toasty brown",
+    "prix": 2500
+   },
+   {
+    "nom": "Rich brown",
+    "prix": 2500
+   },
+   {
+    "nom": "Cherry red",
+    "prix": 2500
+   },
+   {
+    "nom": "Cinnamon",
+    "prix": 2500
+   }
+  ]
+ },
+ {
+  "id": "cils",
+  "nom": "Cils en cluster",
+  "categorie": "Cils",
+  "images": [
+   "/products/cils-1.webp",
+   "/products/cils-2.webp"
+  ],
+  "description": "Kit avec pince et colle.",
+  "options": [
+   {
+    "nom": "Kit complet",
+    "prix": 4000
+   }
+  ]
+ },
+ {
+  "id": "parfums",
+  "nom": "Parfums",
+  "categorie": "Parfums",
+  "images": [
+   "/products/parfums-1.webp",
+   "/products/parfums-2.webp"
+  ],
+  "description": "Quatre senteurs gourmandes et fleuries.",
+  "options": [
+   {
+    "nom": "Coffret 4 senteurs",
+    "prix": 10000
+   },
+   {
+    "nom": "Vanille",
+    "prix": 2500
+   },
+   {
+    "nom": "Chocolat",
+    "prix": 2500
+   },
+   {
+    "nom": "Fleur",
+    "prix": 2500
+   },
+   {
+    "nom": "Bonbon",
+    "prix": 2500
+   }
+  ]
+ },
+ {
+  "id": "bagues",
+  "nom": "Bague de promesse",
+  "categorie": "Bijoux",
+  "images": [
+   "/products/bagues-1.webp"
+  ],
+  "description": "Argent plaqué ou or plaqué, prix par bague.",
+  "options": [
+   {
+    "nom": "Argent plaqué",
+    "prix": 10000
+   },
+   {
+    "nom": "Or plaqué",
+    "prix": 10000
+   }
+  ]
+ },
+ {
+  "id": "ensemble",
+  "nom": "Ensemble argenté",
+  "categorie": "Bijoux",
+  "images": [
+   "/products/ensemble-argent-1.webp"
+  ],
+  "description": "Montre et bracelet en acier inoxydable.",
+  "options": [
+   {
+    "nom": "Ensemble",
+    "prix": 10000
+   }
+  ]
+ },
+ {
+  "id": "montre",
+  "nom": "Montre Casio femme et bracelet",
+  "categorie": "Bijoux",
+  "images": [
+   "/products/montre-1.webp"
+  ],
+  "description": "Acier inoxydable.",
+  "options": [
+   {
+    "nom": "Ensemble",
+    "prix": 12500
+   }
+  ]
+ }
+]
