@@ -2,21 +2,26 @@
 import { useRef, useState } from "react";
 import articles from "@/data/articles.json";
 import boutique from "@/data/boutique.json";
+import vendus from "@/data/vendus.json";
+
+const estVendu = (a) => Boolean(a.vendu) || vendus.includes(a.ref);
 
 const fcfa = (n) => n.toLocaleString("fr-FR") + " F";
 const communes = ["Cocody", "Abobo", "Adjamé", "Anyama", "Attécoubé", "Bingerville", "Koumassi", "Marcory", "Plateau", "Port-Bouët", "Songon", "Treichville", "Yopougon", "Grand-Bassam"];
 const categories = ["Tout", ...new Set(articles.map((a) => a.categorie))];
 
-function Article({ a, ajouter }) {
+function Article({ a, ajouter, dansPanier }) {
   const [o, setO] = useState(0);
   const [t, setT] = useState("S");
   const [img, setImg] = useState(0);
   const opt = a.options[o];
+  const ligne = `${a.nom}${a.options.length > 1 ? `, ${opt.nom}` : ""}${a.tailles ? `, taille ${t}` : ""}`;
   return (
-    <article>
+    <article className={estVendu(a) ? "indispo" : undefined}>
       <button className="photo" onClick={() => setImg((img + 1) % a.images.length)} aria-label={`Photo suivante : ${a.nom}`}>
         <img src={a.images[img]} alt={a.nom} loading="lazy" />
       </button>
+      <small className="ref">Réf. {a.ref}</small>
       <h2>{a.nom}</h2>
       <p>{a.description}</p>
       {a.options.length > 1 && (
@@ -30,7 +35,12 @@ function Article({ a, ajouter }) {
         </select>
       )}
       <div className="ligne">
-        {opt.prix == null ? (
+        {estVendu(a) ? (
+          <>
+            <strong>{fcfa(opt.prix)}</strong>
+            <span className="vendu">Vendu</span>
+          </>
+        ) : opt.prix == null ? (
           <>
             <strong>Prix à confirmer</strong>
             <a className="bouton" href={`https://wa.me/${boutique.whatsapp}?text=${encodeURIComponent(`Bonjour, quel est le prix de : ${a.nom} [${a.ref}] ?`)}`}>Demander le prix</a>
@@ -38,7 +48,9 @@ function Article({ a, ajouter }) {
         ) : (
           <>
             <strong>{fcfa(opt.prix)}</strong>
-            <button className="bouton" onClick={() => ajouter(`${a.nom}${a.options.length > 1 ? `, ${opt.nom}` : ""}${a.tailles ? `, taille ${t}` : ""}`, opt.prix, a.images[0], a.ref)}>Ajouter</button>
+            <button className="bouton" disabled={dansPanier(ligne)} onClick={() => ajouter(ligne, opt.prix, a.images[0], a.ref)}>
+              {dansPanier(ligne) ? "Dans le panier" : "Ajouter"}
+            </button>
           </>
         )}
       </div>
@@ -91,7 +103,7 @@ export default function Shop() {
 
   const changer = (nom, prix, d, image, ref) =>
     setPanier((p) => {
-      const qte = (p[nom]?.qte || 0) + d;
+      const qte = Math.min(1, (p[nom]?.qte || 0) + d);
       const suite = { ...p, [nom]: { prix, qte, image, ref } };
       if (qte <= 0) delete suite[nom];
       return suite;
@@ -129,8 +141,8 @@ export default function Shop() {
         ))}
       </nav>
       <section className="grille">
-        {articles.filter((a) => cat === "Tout" || a.categorie === cat).map((a) => (
-          <Article key={a.id} a={a} ajouter={(n, p, i, r) => changer(n, p, 1, i, r)} />
+        {articles.filter((a) => cat === "Tout" || a.categorie === cat).sort((x, y) => estVendu(x) - estVendu(y)).map((a) => (
+          <Article key={a.id} a={a} ajouter={(n, p, i, r) => changer(n, p, 1, i, r)} dansPanier={(n) => n in panier} />
         ))}
       </section>
 
@@ -145,11 +157,7 @@ export default function Shop() {
             {lignes.map(([n, l]) => (
               <div className="ligne" key={n}>
                 <span className="nom"><img className="mini" src={l.image} alt="" />{n}</span>
-                <span className="qte">
-                  <button aria-label="Retirer un" onClick={() => changer(n, l.prix, -1, l.image, l.ref)}>−</button>
-                  {l.qte}
-                  <button aria-label="Ajouter un" onClick={() => changer(n, l.prix, 1, l.image, l.ref)}>+</button>
-                </span>
+                <button className="fermer" onClick={() => changer(n, l.prix, -1, l.image, l.ref)}>Retirer</button>
               </div>
             ))}
             <p><strong>Total : {fcfa(total)}</strong> (livraison à confirmer)</p>

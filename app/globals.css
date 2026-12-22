@@ -42,3 +42,7 @@ h3 { font: 1.1rem var(--titre), serif; margin-top: 8px; }
 .mini { width: 44px; height: 56px; object-fit: cover; border-radius: 8px; }
 .nom { display: flex; gap: 10px; align-items: center; }
 a.bouton { text-decoration: none; }
+.indispo img { opacity: .45; filter: grayscale(1); }
+.vendu { background: var(--prune); color: #fff; padding: 8px 18px; border-radius: 99px; font-size: .9rem; }
+.bouton:disabled { opacity: .6; cursor: default; }
+.ref { color: var(--fonce); letter-spacing: .08em; margin-top: 4px; }
