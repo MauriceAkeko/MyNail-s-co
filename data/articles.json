@@ -1,216 +1,305 @@
 [
  {
-  "id": "press-on",
-  "nom": "Press on nails caramel",
-  "categorie": "Press on nails",
+  "id": "box-rose",
+  "ref": "B16",
+  "nom": "Box rose",
+  "categorie": "Box",
   "images": [
-   "/products/press-on-caramel-1.webp"
+   "/products/box-rose.webp"
   ],
-  "description": "Faux ongles faits main et réutilisables.",
+  "description": "Masque de visage, chaîne de main, porte-monnaie, lot de boucles d’oreilles, brume, gloss, pince à cheveux, chaîne en or plaqué et ensemble bracelet.",
   "options": [
    {
-    "nom": "Modèle caramel",
-    "prix": 3000
-   },
-   {
-    "nom": "Confection personnalisée",
-    "prix": 4000
-   }
-  ],
-  "tailles": [
-   "XS",
-   "S",
-   "M",
-   "L"
-  ]
- },
- {
-  "id": "rhode",
-  "nom": "Gloss Rhode",
-  "categorie": "Gloss",
-  "images": [
-   "/products/gloss-rhode-1.webp"
-  ],
-  "description": "Baume à lèvres teinté, 8 teintes.",
-  "options": [
-   {
-    "nom": "Ribbon",
-    "prix": 1500
-   },
-   {
-    "nom": "Espresso",
-    "prix": 1500
-   },
-   {
-    "nom": "Toast",
-    "prix": 1500
-   },
-   {
-    "nom": "Salty tan",
-    "prix": 1500
-   },
-   {
-    "nom": "Peach pit",
-    "prix": 1500
-   },
-   {
-    "nom": "Guava spritz",
-    "prix": 1500
-   },
-   {
-    "nom": "Raspberry jelly",
-    "prix": 1500
-   },
-   {
-    "nom": "Vanilla",
-    "prix": 1500
-   }
-  ]
- },
- {
-  "id": "kiko",
-  "nom": "Palette de 6 gloss Kiko",
-  "categorie": "Gloss",
-  "images": [
-   "/products/gloss-kiko-1.webp"
-  ],
-  "description": "En coffret ou à l’unité (précisez la teinte en note).",
-  "options": [
-   {
-    "nom": "Coffret de 6",
+    "nom": "Box",
     "prix": 15000
-   },
-   {
-    "nom": "À l’unité",
-    "prix": 3500
    }
   ]
  },
  {
-  "id": "huda",
-  "nom": "Lip stain Huda Beauty",
-  "categorie": "Gloss",
+  "id": "box-rose-n2",
+  "ref": "B17",
+  "nom": "Box rose N2",
+  "categorie": "Box",
   "images": [
-   "/products/lip-stain-1.webp"
+   "/products/box-rose-n2.webp"
   ],
-  "description": "Tient 24 h sans transfert.",
+  "description": "Masque de visage, chaîne de main, porte-monnaie, lot de boucles d’oreilles, brume, gloss, pince à cheveux et ensemble bracelet.",
   "options": [
    {
-    "nom": "Baby pink",
-    "prix": 2500
-   },
-   {
-    "nom": "Toasty brown",
-    "prix": 2500
-   },
-   {
-    "nom": "Rich brown",
-    "prix": 2500
-   },
-   {
-    "nom": "Cherry red",
-    "prix": 2500
-   },
-   {
-    "nom": "Cinnamon",
-    "prix": 2500
+    "nom": "Box",
+    "prix": 15000
    }
   ]
  },
  {
-  "id": "cils",
-  "nom": "Cils en cluster",
-  "categorie": "Cils",
+  "id": "mini-box-rose",
+  "ref": "B18",
+  "nom": "Mini box rose",
+  "categorie": "Box",
   "images": [
-   "/products/cils-1.webp",
-   "/products/cils-2.webp"
+   "/products/mini-box-rose.webp"
   ],
-  "description": "Kit avec pince et colle.",
+  "description": "Masque de visage, porte-monnaie, lot de boucles d’oreilles, gloss, crayon marron, pince à cheveux, beauty blender, chaîne en or plaqué et ensemble bracelet.",
   "options": [
    {
-    "nom": "Kit complet",
-    "prix": 4000
-   }
-  ]
- },
- {
-  "id": "parfums",
-  "nom": "Parfums",
-  "categorie": "Parfums",
-  "images": [
-   "/products/parfums-1.webp",
-   "/products/parfums-2.webp"
-  ],
-  "description": "Quatre senteurs gourmandes et fleuries.",
-  "options": [
-   {
-    "nom": "Coffret 4 senteurs",
-    "prix": 10000
-   },
-   {
-    "nom": "Vanille",
-    "prix": 2500
-   },
-   {
-    "nom": "Chocolat",
-    "prix": 2500
-   },
-   {
-    "nom": "Fleur",
-    "prix": 2500
-   },
-   {
-    "nom": "Bonbon",
-    "prix": 2500
-   }
-  ]
- },
- {
-  "id": "bagues",
-  "nom": "Bague de promesse",
-  "categorie": "Bijoux",
-  "images": [
-   "/products/bagues-1.webp"
-  ],
-  "description": "Argent plaqué ou or plaqué, prix par bague.",
-  "options": [
-   {
-    "nom": "Argent plaqué",
-    "prix": 10000
-   },
-   {
-    "nom": "Or plaqué",
+    "nom": "Box",
     "prix": 10000
    }
   ]
  },
  {
-  "id": "ensemble",
-  "nom": "Ensemble argenté",
-  "categorie": "Bijoux",
+  "id": "mini-box-rose-noir",
+  "ref": "B19",
+  "nom": "Mini box rose-noir",
+  "categorie": "Box",
   "images": [
-   "/products/ensemble-argent-1.webp"
+   "/products/mini-box-rose-noir.webp"
   ],
-  "description": "Montre et bracelet en acier inoxydable.",
+  "description": "Masque de visage, porte-monnaie, lot de boucles d’oreilles, gloss, beauty blender, pince à cheveux et ensemble bracelet.",
+  "options": [
+   {
+    "nom": "Box",
+    "prix": 9500
+   }
+  ]
+ },
+ {
+  "id": "casio-argent",
+  "ref": "B01",
+  "nom": "Ensemble Casio femme argenté",
+  "categorie": "Montres",
+  "images": [
+   "/products/casio-argent.webp"
+  ],
+  "description": "Montre et bracelets en acier inoxydable.",
   "options": [
    {
     "nom": "Ensemble",
-    "prix": 10000
+    "prix": 13000
    }
   ]
  },
  {
-  "id": "montre",
-  "nom": "Montre Casio femme et bracelet",
-  "categorie": "Bijoux",
+  "id": "cartier-rose",
+  "ref": "B02",
+  "nom": "Ensemble bracelet Cartier",
+  "categorie": "Bracelets",
   "images": [
-   "/products/montre-1.webp"
+   "/products/cartier-rose.webp"
   ],
   "description": "Acier inoxydable.",
   "options": [
    {
     "nom": "Ensemble",
-    "prix": 12500
+    "prix": 4500
+   }
+  ]
+ },
+ {
+  "id": "montre-blanc",
+  "ref": "B03",
+  "nom": "Ensemble montre et bracelet blanc",
+  "categorie": "Montres",
+  "images": [
+   "/products/montre-blanc.webp"
+  ],
+  "description": "Acier inoxydable. Coffret inclus.",
+  "options": [
+   {
+    "nom": "Ensemble",
+    "prix": 6000
+   }
+  ]
+ },
+ {
+  "id": "cartier-chaine",
+  "ref": "B04",
+  "nom": "Ensemble bracelet Cartier avec chaîne de main",
+  "categorie": "Bracelets",
+  "images": [
+   "/products/cartier-chaine.webp"
+  ],
+  "description": "Acier inoxydable.",
+  "options": [
+   {
+    "nom": "Ensemble",
+    "prix": 7000
+   }
+  ]
+ },
+ {
+  "id": "montre-cartier-noir",
+  "ref": "B05",
+  "nom": "Ensemble montre et bracelet Cartier noir",
+  "categorie": "Montres",
+  "images": [
+   "/products/montre-cartier-noir.webp"
+  ],
+  "description": "Acier inoxydable. Coffret inclus.",
+  "options": [
+   {
+    "nom": "Ensemble",
+    "prix": 7500
+   }
+  ]
+ },
+ {
+  "id": "bracelet-trefle-noir",
+  "ref": "B06",
+  "nom": "Ensemble bracelet en acier inoxydable",
+  "categorie": "Bracelets",
+  "images": [
+   "/products/bracelet-trefle-noir.webp"
+  ],
+  "description": "Trèfles noirs et breloques dorées.",
+  "options": [
+   {
+    "nom": "Ensemble",
+    "prix": 3500
+   }
+  ]
+ },
+ {
+  "id": "montre-cuir",
+  "ref": "B07",
+  "nom": "Ensemble montre en cuir et bracelet doré",
+  "categorie": "Montres",
+  "images": [
+   "/products/montre-cuir.webp"
+  ],
+  "description": "Coffret inclus.",
+  "options": [
+   {
+    "nom": "Ensemble",
+    "prix": 6000
+   }
+  ]
+ },
+ {
+  "id": "bracelet-bleu",
+  "ref": "B08",
+  "nom": "Ensemble bracelet bleu",
+  "categorie": "Bracelets",
+  "images": [
+   "/products/bracelet-bleu.webp"
+  ],
+  "description": "Acier inoxydable.",
+  "options": [
+   {
+    "nom": "Ensemble",
+    "prix": 4000
+   }
+  ]
+ },
+ {
+  "id": "montre-rouge-blanc",
+  "ref": "B09",
+  "nom": "Ensemble rouge et blanc",
+  "categorie": "Montres",
+  "images": [
+   "/products/montre-rouge-blanc.webp"
+  ],
+  "description": "Acier inoxydable. Coffret inclus.",
+  "options": [
+   {
+    "nom": "Ensemble",
+    "prix": 8000
+   }
+  ]
+ },
+ {
+  "id": "bracelet-papillons",
+  "ref": "B10",
+  "nom": "Ensemble bracelet papillons",
+  "categorie": "Bracelets",
+  "images": [
+   "/products/bracelet-papillons.webp"
+  ],
+  "description": "Acier inoxydable.",
+  "options": [
+   {
+    "nom": "Ensemble",
+    "prix": 2500
+   }
+  ]
+ },
+ {
+  "id": "montre-doree-cartier",
+  "ref": "B11",
+  "nom": "Ensemble montre et bracelet doré Cartier",
+  "categorie": "Montres",
+  "images": [
+   "/products/montre-doree-cartier.webp"
+  ],
+  "description": "Acier inoxydable. Coffret inclus.",
+  "options": [
+   {
+    "nom": "Ensemble",
+    "prix": 9000
+   }
+  ]
+ },
+ {
+  "id": "bracelet-rose-chaine",
+  "ref": "B12",
+  "nom": "Ensemble bracelet rose avec chaîne de main",
+  "categorie": "Bracelets",
+  "images": [
+   "/products/bracelet-rose-chaine.webp"
+  ],
+  "description": "Acier inoxydable.",
+  "options": [
+   {
+    "nom": "Ensemble",
+    "prix": 5500
+   }
+  ]
+ },
+ {
+  "id": "montre-champagne",
+  "ref": "B13",
+  "nom": "Ensemble montre champagne",
+  "categorie": "Montres",
+  "images": [
+   "/products/montre-champagne.webp"
+  ],
+  "description": "Coffret inclus, sans la chaîne de main.",
+  "options": [
+   {
+    "nom": "Ensemble",
+    "prix": 3500
+   }
+  ]
+ },
+ {
+  "id": "bracelet-jonc",
+  "ref": "B14",
+  "nom": "Ensemble bracelet avec jonc thaïlandais",
+  "categorie": "Bracelets",
+  "images": [
+   "/products/bracelet-jonc.webp"
+  ],
+  "description": "Bracelets fins et jonc émaillé.",
+  "options": [
+   {
+    "nom": "Ensemble",
+    "prix": 5000
+   }
+  ]
+ },
+ {
+  "id": "montre-black",
+  "ref": "B15",
+  "nom": "Ensemble bracelet et montre black",
+  "categorie": "Montres",
+  "images": [
+   "/products/montre-black.webp"
+  ],
+  "description": "Coffret inclus.",
+  "options": [
+   {
+    "nom": "Ensemble",
+    "prix": 5500
    }
   ]
  }

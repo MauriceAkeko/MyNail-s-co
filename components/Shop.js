@@ -30,8 +30,17 @@ function Article({ a, ajouter }) {
         </select>
       )}
       <div className="ligne">
-        <strong>{fcfa(opt.prix)}</strong>
-        <button className="bouton" onClick={() => ajouter(`${a.nom}, ${opt.nom}${a.tailles ? `, taille ${t}` : ""}`, opt.prix)}>Ajouter</button>
+        {opt.prix == null ? (
+          <>
+            <strong>Prix à confirmer</strong>
+            <a className="bouton" href={`https://wa.me/${boutique.whatsapp}?text=${encodeURIComponent(`Bonjour, quel est le prix de : ${a.nom} [${a.ref}] ?`)}`}>Demander le prix</a>
+          </>
+        ) : (
+          <>
+            <strong>{fcfa(opt.prix)}</strong>
+            <button className="bouton" onClick={() => ajouter(`${a.nom}${a.options.length > 1 ? `, ${opt.nom}` : ""}${a.tailles ? `, taille ${t}` : ""}`, opt.prix, a.images[0], a.ref)}>Ajouter</button>
+          </>
+        )}
       </div>
     </article>
   );
@@ -80,10 +89,10 @@ export default function Shop() {
     </label>
   );
 
-  const changer = (nom, prix, d) =>
+  const changer = (nom, prix, d, image, ref) =>
     setPanier((p) => {
       const qte = (p[nom]?.qte || 0) + d;
-      const suite = { ...p, [nom]: { prix, qte } };
+      const suite = { ...p, [nom]: { prix, qte, image, ref } };
       if (qte <= 0) delete suite[nom];
       return suite;
     });
@@ -95,7 +104,10 @@ export default function Shop() {
     const message = [
       `Bonjour ${boutique.nom}, voici ma commande :`,
       "",
-      ...lignes.map(([n, l]) => `• ${l.qte} x ${n} : ${fcfa(l.prix * l.qte)}`),
+      ...lignes.flatMap(([n, l]) => [
+        `• ${l.qte} x ${n} [${l.ref}] : ${fcfa(l.prix * l.qte)}`,
+        `  Photo : ${window.location.origin}${l.image}`,
+      ]),
       `Total articles : ${fcfa(total)} (hors livraison)`,
       "",
       `Nom : ${f.nom}`,
@@ -118,7 +130,7 @@ export default function Shop() {
       </nav>
       <section className="grille">
         {articles.filter((a) => cat === "Tout" || a.categorie === cat).map((a) => (
-          <Article key={a.id} a={a} ajouter={(n, p) => changer(n, p, 1)} />
+          <Article key={a.id} a={a} ajouter={(n, p, i, r) => changer(n, p, 1, i, r)} />
         ))}
       </section>
 
@@ -132,11 +144,11 @@ export default function Shop() {
           <>
             {lignes.map(([n, l]) => (
               <div className="ligne" key={n}>
-                <span>{n}</span>
+                <span className="nom"><img className="mini" src={l.image} alt="" />{n}</span>
                 <span className="qte">
-                  <button aria-label="Retirer un" onClick={() => changer(n, l.prix, -1)}>−</button>
+                  <button aria-label="Retirer un" onClick={() => changer(n, l.prix, -1, l.image, l.ref)}>−</button>
                   {l.qte}
-                  <button aria-label="Ajouter un" onClick={() => changer(n, l.prix, 1)}>+</button>
+                  <button aria-label="Ajouter un" onClick={() => changer(n, l.prix, 1, l.image, l.ref)}>+</button>
                 </span>
               </div>
             ))}

@@ -39,3 +39,6 @@ h3 { font: 1.1rem var(--titre), serif; margin-top: 8px; }
 .info { background: var(--poudre); padding: 12px; border-radius: 10px; display: grid; gap: 8px; }
 .moyens { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .moyens .choix { background: #fff; }
+.mini { width: 44px; height: 56px; object-fit: cover; border-radius: 8px; }
+.nom { display: flex; gap: 10px; align-items: center; }
+a.bouton { text-decoration: none; }
