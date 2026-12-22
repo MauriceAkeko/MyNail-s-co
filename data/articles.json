@@ -64,6 +64,70 @@
   ]
  },
  {
+  "id": "mini-box-violette",
+  "ref": "B20",
+  "nom": "Mini box violette",
+  "categorie": "Box",
+  "images": [
+   "/products/mini-box-violette.webp"
+  ],
+  "description": "Boîte à bijoux et à la fois porte-monnaie, gloss Rhode, un parfum, crayon marron et un bracelet princesse en acier inoxydable.",
+  "options": [
+   {
+    "nom": "Box",
+    "prix": 9000
+   }
+  ]
+ },
+ {
+  "id": "mini-box-pink-2",
+  "ref": "B21",
+  "nom": "Mini box pink 2",
+  "categorie": "Box",
+  "images": [
+   "/products/mini-box-pink-2.webp"
+  ],
+  "description": "Boîte à bijoux et à la fois porte-monnaie, gloss Sheglam, un parfum, crayon marron et un bracelet en acier inoxydable.",
+  "options": [
+   {
+    "nom": "Box",
+    "prix": 9000
+   }
+  ]
+ },
+ {
+  "id": "mini-box-beige",
+  "ref": "B22",
+  "nom": "Mini box beige",
+  "categorie": "Box",
+  "images": [
+   "/products/mini-box-beige.webp"
+  ],
+  "description": "Boîte à bijoux et à la fois porte-monnaie, gloss Rhode, un parfum, crayon marron et une chaîne en argent plaqué.",
+  "options": [
+   {
+    "nom": "Box",
+    "prix": 10000
+   }
+  ]
+ },
+ {
+  "id": "mini-box-pink",
+  "ref": "B23",
+  "nom": "Mini box pink",
+  "categorie": "Box",
+  "images": [
+   "/products/mini-box-pink.webp"
+  ],
+  "description": "Boîte à bijoux et à la fois porte-monnaie, gloss Rhode, un parfum, crayon marron et une chaîne en or plaqué.",
+  "options": [
+   {
+    "nom": "Box",
+    "prix": 10000
+   }
+  ]
+ },
+ {
   "id": "casio-argent",
   "ref": "B01",
   "nom": "Ensemble Casio femme argenté",
