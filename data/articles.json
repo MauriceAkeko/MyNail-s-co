@@ -1,370 +1,266 @@
 [
  {
-  "id": "box-rose",
+  "id": "B16",
   "ref": "B16",
   "nom": "Box rose",
   "categorie": "Box",
-  "images": [
-   "/products/box-rose.webp"
-  ],
+  "prix": 18000,
   "description": "Masque de visage, chaîne de main, porte-monnaie, lot de boucles d’oreilles, brume, gloss, pince à cheveux, chaîne en or plaqué et ensemble bracelet.",
-  "options": [
-   {
-    "nom": "Box",
-    "prix": 18000
-   }
-  ]
+  "photo": "/products/box-rose.webp",
+  "vendu": false,
+  "ordre": 0
  },
  {
-  "id": "box-rose-n2",
+  "id": "B17",
   "ref": "B17",
   "nom": "Box rose N2",
   "categorie": "Box",
-  "images": [
-   "/products/box-rose-n2.webp"
-  ],
+  "prix": 15000,
   "description": "Masque de visage, chaîne de main, porte-monnaie, lot de boucles d’oreilles, brume, gloss, pince à cheveux et ensemble bracelet.",
-  "options": [
-   {
-    "nom": "Box",
-    "prix": 15000
-   }
-  ]
+  "photo": "/products/box-rose-n2.webp",
+  "vendu": false,
+  "ordre": 1
  },
  {
-  "id": "mini-box-rose",
+  "id": "B18",
   "ref": "B18",
   "nom": "Mini box rose",
   "categorie": "Box",
-  "images": [
-   "/products/mini-box-rose.webp"
-  ],
+  "prix": 10000,
   "description": "Masque de visage, porte-monnaie, lot de boucles d’oreilles, gloss, crayon marron, pince à cheveux, beauty blender, chaîne en or plaqué et ensemble bracelet.",
-  "options": [
-   {
-    "nom": "Box",
-    "prix": 10000
-   }
-  ]
+  "photo": "/products/mini-box-rose.webp",
+  "vendu": false,
+  "ordre": 2
  },
  {
-  "id": "mini-box-rose-noir",
+  "id": "B19",
   "ref": "B19",
   "nom": "Mini box rose-noir",
   "categorie": "Box",
-  "images": [
-   "/products/mini-box-rose-noir.webp"
-  ],
+  "prix": 9500,
   "description": "Masque de visage, porte-monnaie, lot de boucles d’oreilles, gloss, beauty blender, pince à cheveux et ensemble bracelet.",
-  "options": [
-   {
-    "nom": "Box",
-    "prix": 9500
-   }
-  ]
+  "photo": "/products/mini-box-rose-noir.webp",
+  "vendu": false,
+  "ordre": 3
  },
  {
-  "id": "mini-box-violette",
+  "id": "B20",
   "ref": "B20",
   "nom": "Mini box violette",
   "categorie": "Box",
-  "images": [
-   "/products/mini-box-violette.webp"
-  ],
+  "prix": 9000,
   "description": "Boîte à bijoux et à la fois porte-monnaie, gloss Rhode, un parfum, crayon marron et un bracelet princesse en acier inoxydable.",
-  "options": [
-   {
-    "nom": "Box",
-    "prix": 9000
-   }
-  ]
+  "photo": "/products/mini-box-violette.webp",
+  "vendu": false,
+  "ordre": 4
  },
  {
-  "id": "mini-box-pink-2",
+  "id": "B21",
   "ref": "B21",
   "nom": "Mini box pink 2",
   "categorie": "Box",
-  "images": [
-   "/products/mini-box-pink-2.webp"
-  ],
+  "prix": 9000,
   "description": "Boîte à bijoux et à la fois porte-monnaie, gloss Sheglam, un parfum, crayon marron et un bracelet en acier inoxydable.",
-  "options": [
-   {
-    "nom": "Box",
-    "prix": 9000
-   }
-  ]
+  "photo": "/products/mini-box-pink-2.webp",
+  "vendu": false,
+  "ordre": 5
  },
  {
-  "id": "mini-box-beige",
+  "id": "B22",
   "ref": "B22",
   "nom": "Mini box beige",
   "categorie": "Box",
-  "images": [
-   "/products/mini-box-beige.webp"
-  ],
+  "prix": 10000,
   "description": "Boîte à bijoux et à la fois porte-monnaie, gloss Rhode, un parfum, crayon marron et une chaîne en argent plaqué.",
-  "options": [
-   {
-    "nom": "Box",
-    "prix": 10000
-   }
-  ]
+  "photo": "/products/mini-box-beige.webp",
+  "vendu": false,
+  "ordre": 6
  },
  {
-  "id": "mini-box-pink",
+  "id": "B23",
   "ref": "B23",
   "nom": "Mini box pink",
   "categorie": "Box",
-  "images": [
-   "/products/mini-box-pink.webp"
-  ],
+  "prix": 10000,
   "description": "Boîte à bijoux et à la fois porte-monnaie, gloss Rhode, un parfum, crayon marron et une chaîne en or plaqué.",
-  "options": [
-   {
-    "nom": "Box",
-    "prix": 10000
-   }
-  ]
+  "photo": "/products/mini-box-pink.webp",
+  "vendu": false,
+  "ordre": 7
  },
  {
-  "id": "casio-argent",
+  "id": "B24",
+  "ref": "B24",
+  "nom": "Montre Casio femme",
+  "categorie": "Bracelets",
+  "prix": 12500,
+  "description": "Montre Casio femme, cadran rose.",
+  "photo": "/products/montre-casio-rose.webp",
+  "vendu": false,
+  "ordre": 8
+ },
+ {
+  "id": "B01",
   "ref": "B01",
   "nom": "Ensemble Casio femme argenté",
-  "categorie": "Montres",
-  "images": [
-   "/products/casio-argent.webp"
-  ],
+  "categorie": "Bracelets",
+  "prix": 13000,
   "description": "Montre et bracelets en acier inoxydable.",
-  "options": [
-   {
-    "nom": "Ensemble",
-    "prix": 13000
-   }
-  ]
+  "photo": "/products/casio-argent.webp",
+  "vendu": false,
+  "ordre": 9
  },
  {
-  "id": "cartier-rose",
+  "id": "B02",
   "ref": "B02",
   "nom": "Ensemble bracelet Cartier",
   "categorie": "Bracelets",
-  "images": [
-   "/products/cartier-rose.webp"
-  ],
+  "prix": 4500,
   "description": "Acier inoxydable.",
-  "options": [
-   {
-    "nom": "Ensemble",
-    "prix": 4500
-   }
-  ]
+  "photo": "/products/cartier-rose.webp",
+  "vendu": false,
+  "ordre": 10
  },
  {
-  "id": "montre-blanc",
+  "id": "B03",
   "ref": "B03",
   "nom": "Ensemble montre et bracelet blanc",
-  "categorie": "Montres",
-  "images": [
-   "/products/montre-blanc.webp"
-  ],
+  "categorie": "Bracelets",
+  "prix": 6000,
   "description": "Acier inoxydable. Coffret inclus.",
-  "options": [
-   {
-    "nom": "Ensemble",
-    "prix": 6000
-   }
-  ]
+  "photo": "/products/montre-blanc.webp",
+  "vendu": false,
+  "ordre": 11
  },
  {
-  "id": "cartier-chaine",
+  "id": "B04",
   "ref": "B04",
   "nom": "Ensemble bracelet Cartier avec chaîne de main",
   "categorie": "Bracelets",
-  "images": [
-   "/products/cartier-chaine.webp"
-  ],
+  "prix": 7000,
   "description": "Acier inoxydable.",
-  "options": [
-   {
-    "nom": "Ensemble",
-    "prix": 7000
-   }
-  ]
+  "photo": "/products/cartier-chaine.webp",
+  "vendu": false,
+  "ordre": 12
  },
  {
-  "id": "montre-cartier-noir",
+  "id": "B05",
   "ref": "B05",
   "nom": "Ensemble montre et bracelet Cartier noir",
-  "categorie": "Montres",
-  "images": [
-   "/products/montre-cartier-noir.webp"
-  ],
+  "categorie": "Bracelets",
+  "prix": 7500,
   "description": "Acier inoxydable. Coffret inclus.",
-  "options": [
-   {
-    "nom": "Ensemble",
-    "prix": 7500
-   }
-  ]
+  "photo": "/products/montre-cartier-noir.webp",
+  "vendu": false,
+  "ordre": 13
  },
  {
-  "id": "bracelet-trefle-noir",
+  "id": "B06",
   "ref": "B06",
   "nom": "Ensemble bracelet en acier inoxydable",
   "categorie": "Bracelets",
-  "images": [
-   "/products/bracelet-trefle-noir.webp"
-  ],
+  "prix": 3500,
   "description": "Trèfles noirs et breloques dorées.",
-  "options": [
-   {
-    "nom": "Ensemble",
-    "prix": 3500
-   }
-  ]
+  "photo": "/products/bracelet-trefle-noir.webp",
+  "vendu": false,
+  "ordre": 14
  },
  {
-  "id": "montre-cuir",
+  "id": "B07",
   "ref": "B07",
   "nom": "Ensemble montre en cuir et bracelet doré",
-  "categorie": "Montres",
-  "images": [
-   "/products/montre-cuir.webp"
-  ],
+  "categorie": "Bracelets",
+  "prix": 6000,
   "description": "Coffret inclus.",
-  "options": [
-   {
-    "nom": "Ensemble",
-    "prix": 6000
-   }
-  ]
+  "photo": "/products/montre-cuir.webp",
+  "vendu": false,
+  "ordre": 15
  },
  {
-  "id": "bracelet-bleu",
+  "id": "B08",
   "ref": "B08",
   "nom": "Ensemble bracelet bleu",
   "categorie": "Bracelets",
-  "images": [
-   "/products/bracelet-bleu.webp"
-  ],
+  "prix": 4000,
   "description": "Acier inoxydable.",
-  "options": [
-   {
-    "nom": "Ensemble",
-    "prix": 4000
-   }
-  ]
+  "photo": "/products/bracelet-bleu.webp",
+  "vendu": false,
+  "ordre": 16
  },
  {
-  "id": "montre-rouge-blanc",
+  "id": "B09",
   "ref": "B09",
   "nom": "Ensemble rouge et blanc",
-  "categorie": "Montres",
-  "images": [
-   "/products/montre-rouge-blanc.webp"
-  ],
+  "categorie": "Bracelets",
+  "prix": 8000,
   "description": "Acier inoxydable. Coffret inclus.",
-  "options": [
-   {
-    "nom": "Ensemble",
-    "prix": 8000
-   }
-  ]
+  "photo": "/products/montre-rouge-blanc.webp",
+  "vendu": false,
+  "ordre": 17
  },
  {
-  "id": "bracelet-papillons",
+  "id": "B10",
   "ref": "B10",
   "nom": "Ensemble bracelet papillons",
   "categorie": "Bracelets",
-  "images": [
-   "/products/bracelet-papillons.webp"
-  ],
+  "prix": 2500,
   "description": "Acier inoxydable.",
-  "options": [
-   {
-    "nom": "Ensemble",
-    "prix": 2500
-   }
-  ]
+  "photo": "/products/bracelet-papillons.webp",
+  "vendu": false,
+  "ordre": 18
  },
  {
-  "id": "montre-doree-cartier",
+  "id": "B11",
   "ref": "B11",
   "nom": "Ensemble montre et bracelet doré Cartier",
-  "categorie": "Montres",
-  "images": [
-   "/products/montre-doree-cartier.webp"
-  ],
+  "categorie": "Bracelets",
+  "prix": 9000,
   "description": "Acier inoxydable. Coffret inclus.",
-  "options": [
-   {
-    "nom": "Ensemble",
-    "prix": 9000
-   }
-  ]
+  "photo": "/products/montre-doree-cartier.webp",
+  "vendu": false,
+  "ordre": 19
  },
  {
-  "id": "bracelet-rose-chaine",
+  "id": "B12",
   "ref": "B12",
   "nom": "Ensemble bracelet rose avec chaîne de main",
   "categorie": "Bracelets",
-  "images": [
-   "/products/bracelet-rose-chaine.webp"
-  ],
+  "prix": 5500,
   "description": "Acier inoxydable.",
-  "options": [
-   {
-    "nom": "Ensemble",
-    "prix": 5500
-   }
-  ]
+  "photo": "/products/bracelet-rose-chaine.webp",
+  "vendu": false,
+  "ordre": 20
  },
  {
-  "id": "montre-champagne",
+  "id": "B13",
   "ref": "B13",
   "nom": "Ensemble montre champagne",
-  "categorie": "Montres",
-  "images": [
-   "/products/montre-champagne.webp"
-  ],
+  "categorie": "Bracelets",
+  "prix": 3500,
   "description": "Coffret inclus, sans la chaîne de main.",
-  "options": [
-   {
-    "nom": "Ensemble",
-    "prix": 3500
-   }
-  ]
+  "photo": "/products/montre-champagne.webp",
+  "vendu": false,
+  "ordre": 21
  },
  {
-  "id": "bracelet-jonc",
+  "id": "B14",
   "ref": "B14",
   "nom": "Ensemble bracelet avec jonc thaïlandais",
   "categorie": "Bracelets",
-  "images": [
-   "/products/bracelet-jonc.webp"
-  ],
+  "prix": 5000,
   "description": "Bracelets fins et jonc émaillé.",
-  "options": [
-   {
-    "nom": "Ensemble",
-    "prix": 5000
-   }
-  ]
+  "photo": "/products/bracelet-jonc.webp",
+  "vendu": false,
+  "ordre": 22
  },
  {
-  "id": "montre-black",
+  "id": "B15",
   "ref": "B15",
   "nom": "Ensemble bracelet et montre black",
-  "categorie": "Montres",
-  "images": [
-   "/products/montre-black.webp"
-  ],
+  "categorie": "Bracelets",
+  "prix": 5500,
   "description": "Coffret inclus.",
-  "options": [
-   {
-    "nom": "Ensemble",
-    "prix": 5500
-   }
-  ]
+  "photo": "/products/montre-black.webp",
+  "vendu": false,
+  "ordre": 23
  }
 ]

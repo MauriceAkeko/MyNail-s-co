@@ -1,0 +1,31 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Remplacez par l'UID du compte de la vendeuse (Firebase > Authentication > Utilisateurs)
+    function admin() { return request.auth != null && request.auth.uid == 'REMPLACER_PAR_UID'; }
+
+    function articleValide(d) {
+      return d.keys().hasOnly(['ref','nom','categorie','prix','description','vendu','maj','ordre'])
+        && d.nom is string && d.nom.size() > 0 && d.nom.size() <= 120
+        && d.categorie is string && d.categorie.size() > 0 && d.categorie.size() <= 40
+        && d.description is string && d.description.size() <= 600
+        && d.prix is number && d.prix >= 0 && d.prix <= 10000000
+        && d.vendu is bool && d.maj is number && d.ordre is number;
+    }
+
+    match /articles/{id} {
+      allow read: if true;
+      allow create, update: if admin() && articleValide(request.resource.data);
+      allow delete: if admin();
+    }
+    match /photos/{id} {
+      allow get: if true;
+      allow list: if false;
+      allow create, update: if admin()
+        && request.resource.data.keys().hasOnly(['data','type','maj'])
+        && request.resource.data.data is string && request.resource.data.data.size() < 900000;
+      allow delete: if admin();
+    }
+    match /{autre=**} { allow read, write: if false; }
+  }
+}
